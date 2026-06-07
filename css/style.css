@@ -1,0 +1,307 @@
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+#left-side {
+    display: flex;
+    flex-direction: column;
+    width: 9.5rem;
+    gap: 2rem;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+#left-side p {
+    font-size: 13px;
+}
+
+#logo{
+    width: 100%;
+}
+#logo svg {
+    width: 2.5rem;
+    height: auto;
+    border-radius: 5px;
+}
+
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+
+}
+.sidebar-item {
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+    gap: 0.5rem;
+    padding: 0.3rem;
+}
+
+.sidebar-item:hover {
+    background-color: #f2f2f2
+}
+
+.sidebar-item svg {
+    width: 1.4rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30rem;
+}   
+
+#stories {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem;
+}
+
+.border-img img {
+   border-radius: 50%;
+   object-fit: cover;
+   border: 2.5px solid white;
+   width: 85%;
+   height: 85%;
+
+}
+
+.border-img {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+   );
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.story {
+    width: 4rem;
+    text-align: center;
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.story:hover {
+    transform: scale(1.1);
+    background-color: #f2f2f2;
+}
+.story p {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;  
+}
+
+#feed {
+    width: 100%;
+    max-width: 25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#feed button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+#feed button:hover {
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+.reel-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 1rem;
+}
+
+.user-info {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 13px;
+}
+
+.user-info img {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+}
+
+.menu svg {
+    width: 1.2rem;
+}
+
+.content {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 5px;
+}
+
+.content video {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+}
+
+.reel-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem;
+    gap: 1rem;
+
+}
+.feedback {
+    display: flex;
+    gap: 0.1rem;
+}
+
+.reel-footer p {
+    font-size: 12px;
+}
+
+.reel-footer svg {
+    width: 1.2rem;
+}
+
+.like,
+.comment,
+.repost,
+.share,
+.save {
+    display: flex;
+    align-items: center;
+}
+
+.caption {
+    padding: 0 1rem;
+    font-size: 12px;
+}
+
+#right-side {
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+    align-items: center;
+}
+
+.follow {
+    color: #0095f6;
+    font-weight: 600;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.follow:hover {
+    color: #33aaff;
+    text-shadow: 0 0 5px rgba(0,149,246,0.3);
+}
+
+.suggestions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+}
+.suggestion-user {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.suggestions p {
+    font-size: 10px;
+}
+
+.suggestions h2 {
+    font-size: 12px;
+}
+.suggestions button {
+    border: none;
+    background-color: transparent;
+    color: blue;
+}
+.suggestions button:hover {
+    color: #3232FF;
+}
+.suggestion {
+    padding: 0.5rem;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.suggestion img {
+    width: 2rem;
+    border-radius: 50%;
+}
+.footer {
+    width: 70%;
+    font-size: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.footer a {
+    text-decoration: none;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    #left-side,
+    #right-side {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    #feed {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #stories {
+        max-width: 100%;
+        width: 100%
+    }
+
+    * {
+    box-sizing: border-box;
+    }
+
+}
